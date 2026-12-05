@@ -1,0 +1,9 @@
+{
+  "description": "Prumo — personal finance web app to sell by subscription (R$ 19,90/month via Cakto): monthly summary, transactions, fixed bills with receipts, savings jars, categories, per-customer accounts and an admin launch/hosting checklist whose first step creates the GitHub repository (with a downloadable source package) that Railway deploys from.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Controle Financeiro Web",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "controle-financeiro-web"
+}

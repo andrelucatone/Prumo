@@ -1,0 +1,1 @@
+ALTER TABLE `settings` ADD COLUMN `github_repo_url` text DEFAULT '' NOT NULL;
